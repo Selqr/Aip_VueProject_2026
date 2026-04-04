@@ -2,19 +2,8 @@
   <v-app>
     <!-- Drawer -->
     <v-navigation-drawer app v-model="drawer">
-      <v-list-item>
-        <v-list-item-content>
-          <v-list-item-title class="title">
-            КИПУ
-          </v-list-item-title>
-          <v-list-item-subtitle>
-            Учебный проект
-          </v-list-item-subtitle>
-        </v-list-item-content>
-      </v-list-item>
-
-      <v-divider></v-divider>
-
+      
+      <!-- Меню -->
       <v-list density="compact">
         <v-list-item
           v-for="link in links"
@@ -31,6 +20,7 @@
           </v-list-item-title>
         </v-list-item>
       </v-list>
+
     </v-navigation-drawer>
 
     <!-- App bar -->
@@ -54,7 +44,7 @@
 
     <!-- Content -->
     <v-main>
-      <router-view></router-view>
+      <router-view />
     </v-main>
   </v-app>
 </template>
