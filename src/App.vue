@@ -25,7 +25,14 @@
 
     <!-- App bar -->
     <v-app-bar app color="primary" dark>
+      
       <v-app-bar-nav-icon @click="drawer = !drawer" />
+
+      <v-toolbar-title>
+        <v-btn to="/">
+          Home
+        </v-btn>
+      </v-toolbar-title>
 
       <v-spacer></v-spacer>
 
@@ -40,6 +47,7 @@
           {{ link.title }}
         </v-btn>
       </v-toolbar-items>
+
     </v-app-bar>
 
     <!-- Content -->
