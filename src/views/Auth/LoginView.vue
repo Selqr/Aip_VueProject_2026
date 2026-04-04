@@ -3,9 +3,8 @@
     <v-row justify="center">
       <v-col cols="12" sm="8" lg="6">
 
-        <v-card class="elevation-12">
-          
-          <v-toolbar dark color="primary" class="pl-4">
+        <v-card class="elevation-12" >
+          <v-toolbar dark color="primary" class="pl-4" >
             Login
           </v-toolbar>
 
@@ -17,14 +16,18 @@
                 name="email"
                 label="Email"
                 type="email"
-              ></v-text-field>
+                v-model="email"
+              >
+              </v-text-field>
 
               <v-text-field
                 prepend-icon="mdi-lock"
                 name="password"
                 label="Password"
                 type="password"
-              ></v-text-field>
+                v-model="password"
+              >
+              </v-text-field>
 
             </v-form>
           </v-card-text>
@@ -45,6 +48,8 @@
 export default {
   data () {
     return {
+      email: "",
+      password: ""
     }
   }
 }
