@@ -3,26 +3,38 @@
     <v-row justify="center">
       <v-col cols="12" xs="12">
         <v-carousel>
-          <v-carousel-item cover>
+          <v-carousel-item
+            v-for="ad in ads"
+            :key="ad.id"
+            :src="ad.src"
+            cover
+          >
+            <div class="ad-link">
+              <v-btn class="error" :to="'/ad/' + ad.id">
+              {{ ad.title }}
+              </v-btn>
+             </div>
           </v-carousel-item>
         </v-carousel>
-      </v-col>
+      </v-col>  
     </v-row>
   </v-container>
 
   <v-container>
     <v-row justify="center">
       <v-col cols="12" xs="12">
-        <v-card>
+
+        <v-card v-for="ad in ads" :key="ad.id" class="mb-4">
           
           <v-img
+            :src="ad.src"
             height="200px"
           ></v-img>
 
           <v-card-title primary-title>
             <div>
-              <h3 class="headline mb-0">Здесь будет заголовок</h3>
-              <div>Здесь будет описание</div>
+              <h3 class="headline mb-0">{{ ad.title }}</h3>
+              <div>{{ ad.desc }}</div>
             </div>
           </v-card-title>
 
@@ -38,6 +50,7 @@
           </v-card-actions>
 
         </v-card>
+
       </v-col>
     </v-row>
   </v-container>
