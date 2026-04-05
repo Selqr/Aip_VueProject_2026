@@ -84,7 +84,8 @@ export default {
         const ad = {
           title: this.title,
           desc: this.description,
-          promo: this.promo
+          promo: this.promo,
+          src: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7"
         }
         console.log(ad)
       }
