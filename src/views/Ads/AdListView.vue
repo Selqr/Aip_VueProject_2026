@@ -5,7 +5,7 @@
         <h1 class="text--secondary mb-3 mt-3">My ads</h1>
 
         <v-card
-          v-for="ad in ads"
+          v-for="ad in myAds"
           :key="ad.id"
           class="mb-3"
           max-width="1000"
@@ -44,39 +44,10 @@
 
 <script>
 export default {
-  data() {
-    return {
-      ads: [
-        {
-          title: "First",
-          desc: "First Desc",
-          promo: true,
-          src: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7",
-          id: "1"
-        },
-        {
-          title: "Second",
-          desc: "Second Desc",
-          promo: true,
-          src: "https://images.unsplash.com/photo-1629429408209-1f912961dbd8",
-          id: "2"
-        },
-        {
-          title: "Third",
-          desc: "Thitd Desc",
-          promo: true,
-          src: "https://images.unsplash.com/photo-1527814050087-3793815479db",
-          id: "3"
-        },
-        {
-          title: "Fouth",
-          desc: "Fouth Desc",
-          promo: true,
-          src: "https://images.unsplash.com/photo-1605773527852-c546a8584ea3",
-          id: "4"
-        }
-      ]
-    }
+  computed: {
+  myAds() {
+    return this.$store.getters.myAds
   }
+}
 }
 </script>
