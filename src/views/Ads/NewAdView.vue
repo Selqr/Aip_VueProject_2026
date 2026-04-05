@@ -35,7 +35,7 @@
         <v-row>
           <v-col cols="8">
             <img
-              src="https://cdn.vuetifyjs.com/images/carousel/squirrel.jpg"
+              src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7"
               height="150"
               class="mt-3"
             />
